@@ -124,12 +124,52 @@ function tryPlayIncorrectSound() {
 }
 
 /**
+ * Get Pacific wall-clock components for a Date.
+ * toLocaleString() + new Date() would reinterpret Pacific wall time in the
+ * browser's own timezone, which returns the wrong day for most of the day.
+ */
+function getPacificTimeParts(date = new Date()) {
+    const parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Los_Angeles',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hourCycle: 'h23'
+    }).formatToParts(date);
+
+    const values = {};
+    for (const part of parts) {
+        if (part.type !== 'literal') values[part.type] = part.value;
+    }
+
+    return {
+        year: Number(values.year),
+        month: Number(values.month),
+        day: Number(values.day),
+        hour: Number(values.hour),
+        minute: Number(values.minute),
+        second: Number(values.second)
+    };
+}
+
+/**
  * Get the current date in Pacific Time (YYYY-MM-DD format)
  */
 function getPacificDate() {
-    const now = new Date();
-    const pacificTime = new Date(now.toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-    return pacificTime.toISOString().split('T')[0];
+    const { year, month, day } = getPacificTimeParts();
+    return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+/**
+ * Pacific UTC offset in ms at the given instant (negative for PDT/PST).
+ */
+function getPacificOffsetMs(date) {
+    const p = getPacificTimeParts(date);
+    const wallAsUtc = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
+    return wallAsUtc - (date.getTime() - date.getUTCMilliseconds());
 }
 
 /**
@@ -137,11 +177,12 @@ function getPacificDate() {
  */
 function getTimeUntilNextMidnightPacific() {
     const now = new Date();
-    const pacificNow = new Date(now.toLocaleString("en-US", { timeZone: "America/Los_Angeles" }));
-    const nextMidnight = new Date(pacificNow);
-    nextMidnight.setDate(nextMidnight.getDate() + 1);
-    nextMidnight.setHours(0, 0, 0, 0);
-    return nextMidnight.getTime() - pacificNow.getTime();
+    const p = getPacificTimeParts(now);
+    const nextMidnightWall = Date.UTC(p.year, p.month - 1, p.day + 1);
+    // Midnight precedes the 2am DST switch, so the offset sampled here is the
+    // one in effect at midnight.
+    const offset = getPacificOffsetMs(new Date(nextMidnightWall));
+    return Math.max(0, nextMidnightWall - offset - now.getTime());
 }
 
 /**
@@ -605,14 +646,16 @@ function handleDailyKeyboardNavigation(event) {
  * Initialize daily trivia on page load
  */
 window.addEventListener('DOMContentLoaded', () => {
-    // Initialize API token for better rate limiting
-    getApiToken().then(token => {
-        if (token) {
-            apiToken = token;
-            localStorage.setItem('daily_opentdb_token', token);
-            console.log('Daily trivia API token initialized');
-        }
-    });
+    // Reuse the cached token; only request a new one when none is stored.
+    if (!apiToken) {
+        getApiToken().then(token => {
+            if (token) {
+                apiToken = token;
+                localStorage.setItem('daily_opentdb_token', token);
+                console.log('Daily trivia API token initialized');
+            }
+        });
+    }
     
     // Note: Daily trivia button event listener is handled in script.js
 
