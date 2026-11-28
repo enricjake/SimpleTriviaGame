@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Science: Gadgets",
-  "question": "What is the name of a simple machine that is made up of a stiff arm that can move freely around a fixed point?",
-  "correct_answer": "Lever",
+  "difficulty": "medium",
+  "category": "Sports",
+  "question": "What is the oldest team in Major League Baseball?",
+  "correct_answer": "Atlanta Braves",
   "incorrect_answers": [
-    "Wedge",
-    "Screw",
-    "Pulley"
+    "Chicago Cubs",
+    "Cincinnati Reds",
+    "St. Louis Cardinals"
   ],
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T10:00:15.296667-08:00"
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T08:45:03.972751-08:00"
 }
