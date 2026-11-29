@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "Sports",
-  "question": "What is the oldest team in Major League Baseball?",
-  "correct_answer": "Atlanta Braves",
+  "difficulty": "easy",
+  "category": "Entertainment: Film",
+  "question": "The 2002 film &quot;28 Days Later&quot; is mainly set in which European country?",
+  "correct_answer": "United Kingdom",
   "incorrect_answers": [
-    "Chicago Cubs",
-    "Cincinnati Reds",
-    "St. Louis Cardinals"
+    "France",
+    "Italy",
+    "Germany"
   ],
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:45:03.972751-08:00"
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:51:10.624099-08:00"
 }
