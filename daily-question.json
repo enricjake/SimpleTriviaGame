@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "Entertainment: Video Games",
-  "question": "How many playable characters are there in Super Smash Bros. for Nintendo 3DS and Wii U?",
-  "correct_answer": "58",
+  "difficulty": "medium",
+  "category": "Entertainment: Film",
+  "question": "What type of cheese, loved by Wallace and Gromit, had it&#039;s sale prices rise after their successful short films?",
+  "correct_answer": "Wensleydale",
   "incorrect_answers": [
-    "48",
-    "51",
-    "55"
+    "Cheddar",
+    "Moon Cheese",
+    "Edam"
   ],
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T21:36:19.535137-08:00"
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:02:12.961348-08:00"
 }
