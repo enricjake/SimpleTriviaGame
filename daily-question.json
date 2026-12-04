@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "Entertainment: Film",
-  "question": "What type of cheese, loved by Wallace and Gromit, had it&#039;s sale prices rise after their successful short films?",
-  "correct_answer": "Wensleydale",
+  "difficulty": "easy",
+  "category": "General Knowledge",
+  "question": "The Quran is the holy book of which Abrahamic religion?",
+  "correct_answer": "Islam",
   "incorrect_answers": [
-    "Cheddar",
-    "Moon Cheese",
-    "Edam"
+    "Christianity",
+    "Judaism",
+    "Rastafarianism"
   ],
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T02:02:12.961348-08:00"
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:47:29.884956-08:00"
 }
