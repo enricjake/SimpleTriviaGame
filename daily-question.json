@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "easy",
-  "category": "General Knowledge",
-  "question": "The Quran is the holy book of which Abrahamic religion?",
-  "correct_answer": "Islam",
+  "category": "Sports",
+  "question": "Which country hosted the 2018 FIFA World Cup?",
+  "correct_answer": "Russia",
   "incorrect_answers": [
-    "Christianity",
-    "Judaism",
-    "Rastafarianism"
+    "Germany",
+    "United States",
+    "Saudi Arabia"
   ],
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T08:47:29.884956-08:00"
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:57:36.343418-08:00"
 }
