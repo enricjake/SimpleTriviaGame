@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Sports",
-  "question": "Which country hosted the 2018 FIFA World Cup?",
-  "correct_answer": "Russia",
+  "difficulty": "hard",
+  "category": "Science: Gadgets",
+  "question": "Which of the following cellular device companies is NOT headquartered in Asia?",
+  "correct_answer": "Nokia",
   "incorrect_answers": [
-    "Germany",
-    "United States",
-    "Saudi Arabia"
+    "LG Electronics",
+    "Samsung",
+    "HTC"
   ],
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T08:57:36.343418-08:00"
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:55:54.707589-08:00"
 }
