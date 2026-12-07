@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "Science: Gadgets",
-  "question": "Which of the following cellular device companies is NOT headquartered in Asia?",
-  "correct_answer": "Nokia",
+  "difficulty": "easy",
+  "category": "Entertainment: Books",
+  "question": "What is the name of Sherlock Holmes&#039;s brother?",
+  "correct_answer": "Mycroft Holmes",
   "incorrect_answers": [
-    "LG Electronics",
-    "Samsung",
-    "HTC"
+    "Mederi Holmes",
+    "Martin Holmes",
+    "Herbie Hancock Holmes"
   ],
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T08:55:54.707589-08:00"
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T13:38:08.694861-08:00"
 }
