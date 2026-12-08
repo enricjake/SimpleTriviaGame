@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Entertainment: Books",
-  "question": "What is the name of Sherlock Holmes&#039;s brother?",
-  "correct_answer": "Mycroft Holmes",
+  "difficulty": "hard",
+  "category": "General Knowledge",
+  "question": "If someone said &quot;you are olid&quot;, what would they mean?",
+  "correct_answer": "You smell extremely unpleasant.",
   "incorrect_answers": [
-    "Mederi Holmes",
-    "Martin Holmes",
-    "Herbie Hancock Holmes"
+    "You are out of shape/weak.",
+    "Your appearance is repulsive.",
+    "You are incomprehensible/an idiot."
   ],
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:38:08.694861-08:00"
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:10:44.194449-08:00"
 }
