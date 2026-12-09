@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "General Knowledge",
-  "question": "If someone said &quot;you are olid&quot;, what would they mean?",
-  "correct_answer": "You smell extremely unpleasant.",
+  "difficulty": "medium",
+  "category": "Entertainment: Film",
+  "question": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+  "correct_answer": "Chicago",
   "incorrect_answers": [
-    "You are out of shape/weak.",
-    "Your appearance is repulsive.",
-    "You are incomprehensible/an idiot."
+    "Dreamgirls",
+    "Cabaret",
+    "All That Jazz"
   ],
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T12:10:44.194449-08:00"
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:16:31.582262-08:00"
 }
