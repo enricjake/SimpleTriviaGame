@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "Entertainment: Film",
-  "question": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
-  "correct_answer": "Chicago",
+  "difficulty": "hard",
+  "category": "Entertainment: Board Games",
+  "question": "What is the sum of all the tiles in a standard box of Scrabble?",
+  "correct_answer": "187",
   "incorrect_answers": [
-    "Dreamgirls",
-    "Cabaret",
-    "All That Jazz"
+    "207",
+    "197",
+    "177"
   ],
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T15:16:31.582262-08:00"
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T17:21:04.603928-08:00"
 }
