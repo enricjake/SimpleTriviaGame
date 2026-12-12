@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "hard",
-  "category": "Entertainment: Board Games",
-  "question": "What is the sum of all the tiles in a standard box of Scrabble?",
-  "correct_answer": "187",
+  "category": "Entertainment: Music",
+  "question": "What year did Dire Straits&#039;s Song &quot;Money for Nothing&quot; release?",
+  "correct_answer": "1985",
   "incorrect_answers": [
-    "207",
-    "197",
-    "177"
+    "1973",
+    "1980",
+    "1991"
   ],
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T17:21:04.603928-08:00"
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T17:20:15.281456-08:00"
 }
