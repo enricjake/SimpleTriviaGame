@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "General Knowledge",
-  "question": "Sciophobia is the fear of what?",
-  "correct_answer": "Shadows",
+  "difficulty": "easy",
+  "category": "Science: Gadgets",
+  "question": "When was the iPhone released?",
+  "correct_answer": "2007",
   "incorrect_answers": [
-    "Eating",
-    "Bright lights",
-    "Transportation"
+    "2005",
+    "2006",
+    "2004"
   ],
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T20:49:16.843597-08:00"
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:36:36.918809-08:00"
 }
