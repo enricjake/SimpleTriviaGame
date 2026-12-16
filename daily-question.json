@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Science: Gadgets",
-  "question": "When was the iPhone released?",
-  "correct_answer": "2007",
+  "difficulty": "hard",
+  "category": "Entertainment: Musicals &amp; Theatres",
+  "question": "Which of these plays was famously first performed posthumously after the playwright committed suicide?",
+  "correct_answer": "4.48 Psychosis",
   "incorrect_answers": [
-    "2005",
-    "2006",
-    "2004"
+    "Hamilton",
+    "Much Ado About Nothing",
+    "The Birthday Party"
   ],
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T19:36:36.918809-08:00"
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:47:05.469965-08:00"
 }
