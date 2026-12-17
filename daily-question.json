@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "Entertainment: Musicals &amp; Theatres",
-  "question": "Which of these plays was famously first performed posthumously after the playwright committed suicide?",
-  "correct_answer": "4.48 Psychosis",
+  "difficulty": "easy",
+  "category": "Science: Gadgets",
+  "question": "When did the CD begin to appear on the consumer market?",
+  "correct_answer": "1982",
   "incorrect_answers": [
-    "Hamilton",
-    "Much Ado About Nothing",
-    "The Birthday Party"
+    "1992",
+    "1972",
+    "1962"
   ],
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:47:05.469965-08:00"
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:58:28.908620-08:00"
 }
