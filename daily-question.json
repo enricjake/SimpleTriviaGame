@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "easy",
-  "category": "Science: Gadgets",
-  "question": "When did the CD begin to appear on the consumer market?",
-  "correct_answer": "1982",
+  "category": "Entertainment: Video Games",
+  "question": "What type of Pok&eacute;mon is Charizard?",
+  "correct_answer": "Fire/Flying",
   "incorrect_answers": [
-    "1992",
-    "1972",
-    "1962"
+    "Fire",
+    "Dragon",
+    "Fire/Dragon"
   ],
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:58:28.908620-08:00"
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:50:08.168489-08:00"
 }
