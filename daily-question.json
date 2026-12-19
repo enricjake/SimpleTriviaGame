@@ -2,13 +2,13 @@
   "type": "multiple",
   "difficulty": "easy",
   "category": "Entertainment: Video Games",
-  "question": "What type of Pok&eacute;mon is Charizard?",
-  "correct_answer": "Fire/Flying",
+  "question": "What does Solid Snake use to hide himself with?",
+  "correct_answer": "Cardboard Box",
   "incorrect_answers": [
-    "Fire",
-    "Dragon",
-    "Fire/Dragon"
+    "Cloaking Device",
+    "Metal Crate",
+    "Cardboard cut-out"
   ],
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:50:08.168489-08:00"
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:58:09.108137-08:00"
 }
