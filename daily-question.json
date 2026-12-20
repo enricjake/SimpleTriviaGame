@@ -2,13 +2,13 @@
   "type": "multiple",
   "difficulty": "easy",
   "category": "Entertainment: Video Games",
-  "question": "What does Solid Snake use to hide himself with?",
-  "correct_answer": "Cardboard Box",
+  "question": "In &quot;Call Of Duty: Zombies&quot;, what is the name of the Pack-A-Punched Crossbow?",
+  "correct_answer": "Awful Lawton",
   "incorrect_answers": [
-    "Cloaking Device",
-    "Metal Crate",
-    "Cardboard cut-out"
+    "Longinus",
+    "V-R11",
+    "Predator"
   ],
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T05:58:09.108137-08:00"
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:14:08.211856-08:00"
 }
