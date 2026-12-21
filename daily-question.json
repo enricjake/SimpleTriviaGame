@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "easy",
-  "category": "Entertainment: Video Games",
-  "question": "In &quot;Call Of Duty: Zombies&quot;, what is the name of the Pack-A-Punched Crossbow?",
-  "correct_answer": "Awful Lawton",
+  "category": "Sports",
+  "question": "Which wrestler won the 2019 Men&rsquo;s Royal Rumble?",
+  "correct_answer": "Seth Rollins",
   "incorrect_answers": [
-    "Longinus",
-    "V-R11",
-    "Predator"
+    "Braun Strowman",
+    "AJ Styles",
+    "Andrade"
   ],
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T06:14:08.211856-08:00"
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:45:16.994583-08:00"
 }
