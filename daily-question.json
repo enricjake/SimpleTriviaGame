@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Sports",
-  "question": "Which wrestler won the 2019 Men&rsquo;s Royal Rumble?",
-  "correct_answer": "Seth Rollins",
+  "difficulty": "medium",
+  "category": "Entertainment: Comics",
+  "question": "In &quot;Sonic the Hedgehog&quot; comic, who was the creator of Roboticizer? ",
+  "correct_answer": "Professor Charles the Hedgehog",
   "incorrect_answers": [
-    "Braun Strowman",
-    "AJ Styles",
-    "Andrade"
+    "Julian Robotnik",
+    "Ivo Robotnik",
+    "Snively Robotnik"
   ],
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:45:16.994583-08:00"
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:42:31.181927-08:00"
 }
