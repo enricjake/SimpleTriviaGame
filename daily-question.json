@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "medium",
-  "category": "Entertainment: Comics",
-  "question": "In &quot;Sonic the Hedgehog&quot; comic, who was the creator of Roboticizer? ",
-  "correct_answer": "Professor Charles the Hedgehog",
+  "category": "Geography",
+  "question": "The formerly East-Prussian city of K&ouml;nigsberg is known as which Russian City today?",
+  "correct_answer": "Kaliningrad",
   "incorrect_answers": [
-    "Julian Robotnik",
-    "Ivo Robotnik",
-    "Snively Robotnik"
+    "Kazan",
+    "Kursk",
+    "Krasnodar"
   ],
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T07:42:31.181927-08:00"
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:38:55.476809-08:00"
 }
