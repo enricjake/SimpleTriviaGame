@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "medium",
-  "category": "Geography",
-  "question": "The formerly East-Prussian city of K&ouml;nigsberg is known as which Russian City today?",
-  "correct_answer": "Kaliningrad",
+  "category": "Entertainment: Video Games",
+  "question": "When was Final Fantasy XV released?",
+  "correct_answer": "November 29th, 2016",
   "incorrect_answers": [
-    "Kazan",
-    "Kursk",
-    "Krasnodar"
+    "October 25th, 2016",
+    "December 31th, 2016",
+    "November 30th, 2016"
   ],
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T07:38:55.476809-08:00"
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:34:26.731598-08:00"
 }
