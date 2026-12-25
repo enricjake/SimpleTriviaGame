@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "Entertainment: Video Games",
-  "question": "When was Final Fantasy XV released?",
-  "correct_answer": "November 29th, 2016",
+  "difficulty": "easy",
+  "category": "Mythology",
+  "question": "An Ankh is the Egyptian Hieroglyph for what?",
+  "correct_answer": "Life",
   "incorrect_answers": [
-    "October 25th, 2016",
-    "December 31th, 2016",
-    "November 30th, 2016"
+    "Love",
+    "Hatred",
+    "Poison"
   ],
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T07:34:26.731598-08:00"
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:35:58.243792-08:00"
 }
