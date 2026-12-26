@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Mythology",
-  "question": "An Ankh is the Egyptian Hieroglyph for what?",
-  "correct_answer": "Life",
+  "difficulty": "hard",
+  "category": "Entertainment: Books",
+  "question": "In the Beatrix Potter books, what type of animal is Tommy Brock?",
+  "correct_answer": "Badger",
   "incorrect_answers": [
-    "Love",
-    "Hatred",
-    "Poison"
+    "Fox",
+    "Frog",
+    "Rabbit"
   ],
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T07:35:58.243792-08:00"
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:47:56.575416-08:00"
 }
