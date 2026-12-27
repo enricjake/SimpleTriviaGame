@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "Entertainment: Books",
-  "question": "In the Beatrix Potter books, what type of animal is Tommy Brock?",
-  "correct_answer": "Badger",
+  "difficulty": "medium",
+  "category": "Entertainment: Video Games",
+  "question": "In the game Minecraft, how many iron ingots are required to make an iron golem?",
+  "correct_answer": "36",
   "incorrect_answers": [
-    "Fox",
-    "Frog",
-    "Rabbit"
+    "40",
+    "32",
+    "46"
   ],
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:47:56.575416-08:00"
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:13:32.743254-08:00"
 }
