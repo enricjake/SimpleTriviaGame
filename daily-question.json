@@ -1,14 +1,14 @@
 {
   "type": "multiple",
   "difficulty": "medium",
-  "category": "Entertainment: Video Games",
-  "question": "In the game Minecraft, how many iron ingots are required to make an iron golem?",
-  "correct_answer": "36",
+  "category": "Geography",
+  "question": "What is the state capital of South Dakota?",
+  "correct_answer": "Pierre",
   "incorrect_answers": [
-    "40",
-    "32",
-    "46"
+    "Sioux Falls",
+    "Rapid City",
+    "Watertown"
   ],
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T07:13:32.743254-08:00"
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:49:55.429773-08:00"
 }
