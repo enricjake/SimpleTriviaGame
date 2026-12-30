@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "General Knowledge",
-  "question": "What is the Italian word for &quot;tomato&quot;?",
-  "correct_answer": "Pomodoro",
+  "difficulty": "easy",
+  "category": "Entertainment: Music",
+  "question": "&quot;The Singing Cowboy&quot; Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
+  "correct_answer": "White Christmas",
   "incorrect_answers": [
-    "Aglio",
-    "Cipolla",
-    "Peperoncino"
+    "Frosty the Snowman",
+    "Rudolph the Red-Nosed Reindeer",
+    "Here Comes Santa Claus"
   ],
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T08:21:31.332859-08:00"
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:55:55.635277-08:00"
 }
