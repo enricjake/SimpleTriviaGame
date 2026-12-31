@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "easy",
-  "category": "Entertainment: Music",
-  "question": "&quot;The Singing Cowboy&quot; Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
-  "correct_answer": "White Christmas",
+  "difficulty": "hard",
+  "category": "Entertainment: Film",
+  "question": "What was the wifi password given to Stephen Strange in Doctor Strange?",
+  "correct_answer": "Shambala",
   "incorrect_answers": [
-    "Frosty the Snowman",
-    "Rudolph the Red-Nosed Reindeer",
-    "Here Comes Santa Claus"
+    "Peace",
+    "Ancient",
+    "Chakra"
   ],
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T07:55:55.635277-08:00"
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:11:42.243670-08:00"
 }
