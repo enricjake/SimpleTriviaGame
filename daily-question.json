@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "hard",
-  "category": "Entertainment: Film",
-  "question": "What was the wifi password given to Stephen Strange in Doctor Strange?",
-  "correct_answer": "Shambala",
+  "difficulty": "medium",
+  "category": "Entertainment: Music",
+  "question": "Which one of these people has been in the band &#039;&#039;Metallica&#039;&#039; in the past?",
+  "correct_answer": "Dave Mustaine",
   "incorrect_answers": [
-    "Peace",
-    "Ancient",
-    "Chakra"
+    "Kurt Cobain",
+    "Joey Belladonna",
+    "Dave Lombardo"
   ],
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T08:11:42.243670-08:00"
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:30:09.247107-08:00"
 }
