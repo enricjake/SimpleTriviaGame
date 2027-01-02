@@ -1,14 +1,14 @@
 {
   "type": "multiple",
-  "difficulty": "medium",
-  "category": "Entertainment: Music",
-  "question": "Which one of these people has been in the band &#039;&#039;Metallica&#039;&#039; in the past?",
-  "correct_answer": "Dave Mustaine",
+  "difficulty": "hard",
+  "category": "Entertainment: Television",
+  "question": "In the TV Show &quot;Donkey Kong Country&quot;, which episode did the song &quot;Eddie, Let Me Go Back To My Home&quot; play in?",
+  "correct_answer": "It&#039;s a Wonderful Life",
   "incorrect_answers": [
-    "Kurt Cobain",
-    "Joey Belladonna",
-    "Dave Lombardo"
+    "Message In A Bottle Show",
+    "To The Moon Baboon",
+    "Ape-Nesia"
   ],
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T08:30:09.247107-08:00"
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:13:52.803148-08:00"
 }
