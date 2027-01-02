@@ -73,10 +73,12 @@ const TriviaGame = (function() {
                 hintBtn.className = 'fifty-fifty-btn';
                 hintBtn.innerHTML = '50/50';
                 hintBtn.title = 'Remove 2 wrong answers';
-                hintBtn.addEventListener('click', useFiftyFifty);
                 controls.insertBefore(hintBtn, controls.firstChild);
                 elements.fiftyFiftyBtn = hintBtn;
             }
+        }
+        if (elements.fiftyFiftyBtn) {
+            elements.fiftyFiftyBtn.addEventListener('click', useFiftyFifty);
         }
     }
 

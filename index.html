@@ -15,11 +15,11 @@
     <div class="container">
         <h1>Trivia Challenge</h1>
         <div class="top-controls">
-            <button id="themeToggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">🌙</button>
-            <button id="settingsBtn" class="settings-btn">⚙️ Settings</button>
+            <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle Dark/Light Mode">🌓</button>
+            <button id="settingsBtn" class="settings-btn" type="button">⚙️ Settings</button>
         </div>
         <div class="settings-panel" id="settingsPanel" tabindex="-1">
-            <h3>Game Settings</h3>
+            <h2>Game Settings</h2>
             <div class="setting-group">
                 <label for="questionCount">Number of Questions:</label>
                 <select id="questionCount">
@@ -102,12 +102,14 @@
                 </div>
                 <p id="selectionMessage" class="selection-message" style="display: none;">Please select an answer</p>
                 <div class="controls">
-                    <button id="quitBtn" class="quit-btn" aria-label="Quit Game">Quit</button>
-                    <button id="nextBtn" disabled aria-label="Next Question">Next Question</button>
+                    <button id="quitBtn" class="quit-btn" type="button" aria-label="Quit Game">Quit</button>
+                    <button id="fiftyFiftyBtn" class="fifty-fifty-btn" type="button" title="Remove 2 wrong answers">50/50</button>
+                    <button id="nextBtn" disabled type="button" aria-label="Next Question">Next Question</button>
                 </div>
                 <div class="score-container">
                     <p>Score: <span id="score">0</span></p>
                     <p>Question: <span id="questionNumber">0</span>/<span id="totalQuestions">10</span></p>
+                    <p id="streakDisplay" class="streak-display">Streak: <span id="streakValue">0</span> 🔥</p>
                 </div>
             </div>
             <div class="game-over" id="gameOver">
@@ -116,9 +118,9 @@
                 <div class="final-stats" id="finalStats"></div>
                 <div class="answer-summary" id="answerSummary"></div>
                 <div class="game-over-buttons">
-                    <button id="homeBtnRegular">🏠 Home</button>
-                    <button id="playAgainBtn">Play Again</button>
-                    <button id="shareScoreBtn">Share Score</button>
+                    <button id="homeBtnRegular" type="button">🏠 Home</button>
+                    <button id="playAgainBtn" type="button">Play Again</button>
+                    <button id="shareScoreBtn" type="button">Share Score</button>
                 </div>
             </div>
             <div class="goodbye-message" id="goodbyeMessage" style="display: none;">
