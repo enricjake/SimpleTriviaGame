@@ -1261,10 +1261,18 @@ body.dark-mode .option:hover {
   border-color: var(--color-primary);
 }
 
-body.dark-mode .option.selected,
-body.dark-mode .option.correct,
-body.dark-mode .option.incorrect {
+body.dark-mode .option.selected { color: #ffffff; }
+
+body.dark-mode .option.correct {
+  background-color: var(--color-success);
   color: #ffffff;
+  border-color: var(--color-success);
+}
+
+body.dark-mode .option.incorrect {
+  background-color: var(--color-danger);
+  color: #ffffff;
+  border-color: var(--color-danger);
 }
 
 body.dark-mode .mode-btn {
