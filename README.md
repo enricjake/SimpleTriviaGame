@@ -4,6 +4,10 @@ A fun and interactive web-based trivia game that tests your knowledge with quest
 
 ![Simple Trivia gameplay](assets/gameplay.png)
 
+## 🎮 Play
+
+[Play online](https://enricjake.github.io/SimpleTriviaGame/)
+
 ## 🎮 Features
 
 - **Dynamic Question Loading**: Trivia questions fetched from [Open Trivia DB](https://opentdb.com)
